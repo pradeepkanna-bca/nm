@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Naan Mudhalvan</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .left {
+      background-color: #002f6c;
+      color: white;
+      width: 35%;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .left img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .left h3 {
+      margin-top: 30px;
+      letter-spacing: 1px;
+    }
+
+    .left p {
+      font-size: 15px;
+      margin-top: 10px;
+    }
+
+    .right {
+      width: 65%;
+      padding: 30px 40px;
+    }
+
+    .right h1 {
+      text-transform: lowercase;
+      font-weight: bold;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      background-color: #d1d5db;
+      display: inline-block;
+      padding: 8px 20px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .skills ul,
+    .education ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    .hobbies ol {
+      padding-left: 20px;
+    }
+
+    .download-button {
+      margin-top: 40px;
+      padding: 12px 25px;
+      font-size: 16px;
+      background-color: #002f6c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .download-button:hover {
+      background-color: #014f9a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Left Side -->
+    <div class="left">
+      <img src="photo.jpg.jpg" alt="Your Photo">
+      <h3>CONTACT</h3>
+      <p>
+        I am a second-year college student passionate about technology.  
+        I aim to gain practical experience and grow as a front-end developer.
+      </p>
+      <h3>LANGUAGE</h3>
+      <p>Tamil</p>
+      <p>English</p>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+      <h1>pradeep kanna</h1>
+
+      <div class="section education">
+        <div class="section-title">EDUCATION</div>
+        <ul>
+          <li>SSLC</li>
+          <li>HSE(+1)</li>
+          <li>HSE(+2)</li>
+        </ul>
+      </div>
+
+      <div class="section skills">
+        <div class="section-title">SKILLS</div>
+        <ul>
+          <li>HTML</li>
+          <li>PYTHON</li>
+          <li>C++</li>
+          <li>JAVASCRIPT</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+
+      <div class="section hobbies">
+        <div class="section-title">HOBBIES AND INTERESTS</div>
+        <ol>
+          <li>Designing websites</li>
+          <li>Learning new skills</li>
+          <li>Graphic design</li>
+          <li>Listening music</li>
+        </ol>
+      </div>
+
+      <button class="download-button" onclick="downloadResume()">Download Resume</button>
+    </div>
+  </div>
+
+  <script>
+    function downloadResume() {
+      window.open('biodata.pdf', '_blank');
+    }
+  </script>
+
+</body>
+</html>
